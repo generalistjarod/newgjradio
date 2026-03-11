@@ -71,6 +71,7 @@ import java.net.CookieManager
 import java.net.CookiePolicy
 import java.util.concurrent.TimeUnit
 import kotlin.random.Random
+import androidx.core.content.edit
 
 // Data models
 data class RadioCategory(val name: String, val samples: List<RadioStation>)
@@ -146,6 +147,7 @@ class RadioApp : android.app.Application() {
     }
 }
 
+@androidx.annotation.OptIn(UnstableApi::class)
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun MainScreen() {
@@ -224,7 +226,12 @@ fun MainScreen() {
             if (it.name == stationName) it.copy(isFavorite = !it.isFavorite) else it
         }
         radioStations = updatedStations
-        prefs.edit().putStringSet("favorite_stations", updatedStations.filter { it.isFavorite }.map { it.name }.toSet()).apply()
+        prefs.edit {
+            putStringSet(
+                "favorite_stations",
+                updatedStations.filter { it.isFavorite }.map { it.name }.toSet()
+            )
+        }
     }
 
     fun toggleLock() {
@@ -254,7 +261,7 @@ fun MainScreen() {
         if (isTimerRunning && sleepTimeRemaining > 0) {
             delay(1000)
             sleepTimeRemaining--
-        } else if (isTimerRunning && sleepTimeRemaining <= 0) {
+        } else if (isTimerRunning) {
             isTimerRunning = false
             exoPlayer.stop()
             (context as? Activity)?.finish()
@@ -270,7 +277,7 @@ fun MainScreen() {
         } catch (e: Exception) {
             emptyList()
         }
-        val allStationNames = stationsFromJson.map { it.name }.toSet()
+        stationsFromJson.map { it.name }.toSet()
 
         val savedFavorites = prefs.getStringSet("favorite_stations", emptySet()) ?: emptySet()
         radioStations = stationsFromJson.map { it.copy(isFavorite = it.name in savedFavorites) }
