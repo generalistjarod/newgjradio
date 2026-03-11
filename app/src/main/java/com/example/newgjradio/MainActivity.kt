@@ -299,7 +299,7 @@ fun MainScreen() {
                 currentStationName = station?.name ?: ""
                 currentStationImage = station?.image
                 currentStationIndex = exoPlayer.currentMediaItemIndex
-                station?.name?.let { prefs.edit().putString("last_played_station_name", it).apply() }
+                station?.name?.let { prefs.edit { putString("last_played_station_name", it) } }
                 exoPlayer.play()
             }
             override fun onVolumeChanged(volume: Float) { playerVolume = volume }
