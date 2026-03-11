@@ -1,5 +1,6 @@
 package com.example.newgjradio
 
+import android.annotation.SuppressLint
 import android.app.Activity
 import android.content.Context
 import android.content.res.Configuration
@@ -22,6 +23,7 @@ import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.VolumeUp
 import androidx.compose.material.icons.filled.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -461,6 +463,7 @@ fun StationList(stations: List<RadioStation>, currentStationName: String, onStat
     }
 }
 
+@SuppressLint("DiscouragedApi")
 @androidx.annotation.OptIn(UnstableApi::class)
 @Composable
 fun PlayerScreen(
@@ -572,7 +575,7 @@ fun PlayerScreen(
                             }
                         }
                         IconButton(onClick = onToggleResizeMode, enabled = isVideoAvailable) { Icon(Icons.Filled.AspectRatio, "Aspect", tint = Color.White.copy(alpha = 0.7f)) }
-                        IconButton(onClick = onToggleVolumeControl) { Icon(Icons.Default.VolumeUp, "Volume", tint = Color.White.copy(alpha = 0.7f)) }
+                        IconButton(onClick = onToggleVolumeControl) { Icon(Icons.AutoMirrored.Filled.VolumeUp, "Volume", tint = Color.White.copy(alpha = 0.7f)) }
                         if (showVolumeControl) { Slider(value = playerVolume, onValueChange = onVolumeChange, modifier = Modifier.width(120.dp)) }
                         IconButton(onClick = onShuffleClick) { Icon(Icons.Default.Shuffle, "Shuffle Fav", tint = Color.Red) }
                         IconButton(onClick = onShuffleAllClick) { Icon(Icons.Default.Autorenew, "Shuffle All", tint = Color.White.copy(alpha = 0.7f)) }
