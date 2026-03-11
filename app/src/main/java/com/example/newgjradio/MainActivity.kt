@@ -274,7 +274,7 @@ fun MainScreen() {
              val jsonString = context.assets.open("media.exolist.json").bufferedReader().use { it.readText() }
             val listType = object : TypeToken<List<RadioCategory>>() {}.type
             Gson().fromJson<List<RadioCategory>>(jsonString, listType).firstOrNull()?.samples ?: emptyList()
-        } catch (e: Exception) {
+        } catch (_: Exception) {
             emptyList()
         }
         stationsFromJson.map { it.name }.toSet()
@@ -420,7 +420,7 @@ fun MainScreen() {
                 onInteraction = { handleInteraction() }
             )
 
-            val isPortrait = LocalConfiguration.current.orientation == Configuration.ORIENTATION_PORTRAIT
+
             if (drawerState.isClosed && !isLocked && showControls) {
                 IconButton(
                     onClick = { scope.launch { drawerState.open() } },
