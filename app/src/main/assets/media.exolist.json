@@ -1,0 +1,105 @@
+[
+  {
+    "name": "click me",
+    "samples": [
+
+      {
+        "name": "BBC WS(a)",
+        "uri": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
+        "image": "bbcworldservice",
+        "isFavorite": true
+      },
+      {
+        "name": "CNN intl(a)",
+        "uri": "https://tunein.cdnstream1.com/3519_96.mp3",
+        "image": "cnn_international_logo",
+        "isFavorite": true
+      },
+      {
+        "name": "CNN US(a) ",
+        "uri": "https://tunein.cdnstream1.com/2868_96.mp3",
+        "image": "cnnus",
+        "isFavorite": false
+      },
+      {
+        "name": "CNN HLN(a) ",
+        "uri": "https://tunein.cdnstream1.com/2876_96.mp3",
+        "image": "hln",
+        "isFavorite": false
+      },
+      {
+        "name": "NPR News Now(a)",
+        "uri": "https://npr-ice.streamguys1.com/live.mp3?ck=1688176741455",
+        "image": "nprnews",
+        "isFavorite": true
+      },
+      {
+        "name": "WNYC FM(a)",
+        "uri": "https://fm939.wnyc.org/wnycfm?nyprBrowserId=3036bced798dfe00",
+        "image": "wnyc",
+        "isFavorite": false
+      },
+      {
+        "name": "WNYC 2mins(a)",
+        "uri": "https://waaa.wnyc.org/newscast/news_latest_newscast.mp3",
+        "image": "wnyc",
+        "isFavorite": true
+      },
+      {
+        "name": "SKYNEWS 2Mins(a)",
+        "uri": "https://video.news.sky.com/snr/news/snrnews.mp3",
+        "image": "skynews",
+        "isFavorite": false
+      },
+      {
+        "name": "ABC news radio(a)",
+        "uri": "https://mediaserviceslive.akamaized.net/hls/live/2109425/newsradio/v0-221.m3u8",
+        "image": "abcaustralia",
+        "isFavorite": false
+      },
+      {
+        "name": "ABC radio national(a)",
+        "uri": "https://mediaserviceslive.akamaized.net/hls/live/2038318/rnnsw/index.m3u8",
+        "image": "abcaustralia",
+        "isFavorite": false
+      },
+      {
+        "name": "Al Jazeera(a)",
+        "uri": "https://live-hls-web-aje-gcp.thehlive.com/VOICE-AJE/01.m3u8",
+        "image": "aljazeera",
+        "isFavorite": false
+      },
+      {
+        "name": "Bloomberg Radio(a)",
+        "uri": "https://tunein.cdnstream1.com/3521_96.aac",
+        "image": "bloombergradio",
+        "isFavorite": false
+      },
+       {
+        "name": "BBC radio 1D(a)",
+        "uri": "https://as-hls-ww-live.akamaized.net/pool_62063831/live/ww/bbc_radio_one_dance/bbc_radio_one_dance.isml/bbc_radio_one_dance-audio%3d96000.norewind.m3u8",
+        "image": "bbcradio1dance",
+        "isFavorite": false
+      },
+      {
+        "name": "BBC radio 1xtra(a)",
+        "uri": "https://as-hls-ww-live.akamaized.net/pool_92079267/live/ww/bbc_1xtra/bbc_1xtra.isml/bbc_1xtra-audio%3d96000.norewind.m3u8",
+        "image": "bbcradio1extra",
+        "isFavorite": false
+      },
+      {
+        "name": "BBC radio 1(a)",
+        "uri": "https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio%3d96000.norewind.m3u8",
+        "image": "bbcradio1",
+        "isFavorite": false
+      },
+
+      {
+        "name": "Wonder 2(v)",
+        "uri": "https://lds-wonder-plex.amagi.tv/playlist.m3u8",
+        "image": "wonder",
+        "isFavorite": false
+      }
+    ]
+  }
+]
